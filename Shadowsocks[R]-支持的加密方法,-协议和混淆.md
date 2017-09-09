@@ -1,3 +1,7 @@
+Shadowsocks 二进制文件来自项目 [shadowsocks/openwrt-shadowsocks](https://github.com/shadowsocks/openwrt-shadowsocks) , 所支持的配置请参考 [README](https://github.com/shadowsocks/openwrt-shadowsocks#配置)
+
+ShadowsocksR 二进制文件来自项目 [ywb94/openwrt-ssr](https://github.com/ywb94/openwrt-ssr) , 它所支持的配置请参考其源码: [client-config.lua](https://github.com/ywb94/openwrt-ssr/blob/master/files/luci/model/cbi/shadowsocksr/client-config.lua#L24)
+
 ```lua
 encrypt_methods = {
 	"table",
